@@ -2,6 +2,8 @@
 
 Old-to-new section tables for India's 2023 criminal laws, and plain checklists for common family matters. Free to use, in Markdown and CSV.
 
+Checklists in this repository: [land records from abroad](check-land-records-india-from-abroad.md), [verify a birth certificate](verify-indian-birth-certificate.md), [NRI divorce](nri-divorce-checklists-india.md) and [Delhi traffic challan Lok Adalat](delhi-traffic-challan-lok-adalat-checklist.md).
+
 The Bharatiya Nyaya Sanhita (BNS), Bharatiya Nagarik Suraksha Sanhita (BNSS) and Bharatiya Sakshya Adhiniyam (BSA) came into force on 1 July 2024. Acts done before that date are generally still charged under the old Indian Penal Code.
 
 ## Section tables
