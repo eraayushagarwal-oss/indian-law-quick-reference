@@ -8,6 +8,10 @@ The Bharatiya Nyaya Sanhita (BNS), Bharatiya Nagarik Suraksha Sanhita (BNSS) and
 
 ## Section tables
 
+The tables below show the sections people ask about most. For every section, use the [IPC to BNS, CrPC to BNSS and Evidence Act to BSA section finder](https://blog.advocateaayushagarwal.com/ipc-to-bns-crpc-to-bnss-section-converter/) ([Hindi](https://blog.advocateaayushagarwal.com/hi/ipc-to-bns-crpc-to-bnss-section-converter/)), which also explains which law applies to a case from before 1 July 2024. The CSV files hold the full tables.
+
+The Code of Civil Procedure, 1908 was not replaced.
+
 ### IPC 1860 to BNS 2023
 
 | IPC 1860 | BNS 2023 | Subject |
@@ -67,7 +71,7 @@ The Bharatiya Nyaya Sanhita (BNS), Bharatiya Nagarik Suraksha Sanhita (BNSS) and
 | 506 | 351(2) and (3) | Criminal intimidation (punishment) |
 | 509 | 79 | Word or act to insult modesty of a woman |
 
-Download: [ipc-to-bns.csv](ipc-to-bns.csv)
+Full table: [ipc-to-bns.csv](ipc-to-bns.csv)
 
 ### CrPC 1973 to BNSS 2023
 
@@ -92,7 +96,7 @@ Download: [ipc-to-bns.csv](ipc-to-bns.csv)
 | 439 | 483 | Bail: High Court and Sessions Court |
 | 482 | 528 | Inherent powers of the High Court |
 
-Download: [crpc-to-bnss.csv](crpc-to-bnss.csv)
+Full table: [crpc-to-bnss.csv](crpc-to-bnss.csv)
 
 ### Evidence Act 1872 to BSA 2023
 
@@ -104,9 +108,9 @@ Download: [crpc-to-bnss.csv](crpc-to-bnss.csv)
 | 101 | 104 | Burden of proof |
 | 114 | 119 | Presumptions the court may draw |
 
-Download: [evidence-act-to-bsa.csv](evidence-act-to-bsa.csv)
+Full table: [evidence-act-to-bsa.csv](evidence-act-to-bsa.csv)
 
-Two IPC offences have no direct match in the BNS: Section 377 and Section 497 (adultery).
+Some IPC sections have no direct match in the BNS, including Section 377 and Section 497 (adultery).
 
 ## Checklists
 
