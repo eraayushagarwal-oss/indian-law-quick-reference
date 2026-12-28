@@ -154,7 +154,7 @@ Sample email and format: [Law internship guide](https://blog.advocateaayushagarw
 
 ## Found a mistake?
 
-Open an issue with the section number and the official source. Please check the text of the law on [India Code](https://www.indiacode.nic.in/) before you rely on any table.
+Open an issue with the section number and the official source. Please check the text of the law on [India Code](https://indiacode.gov.in/) before you rely on any table.
 
 ## Author
 
