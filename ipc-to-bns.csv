@@ -1,55 +1,537 @@
 IPC 1860,BNS 2023,Subject
-34,3(5),Common intention
-120B,61(2),Criminal conspiracy
-124A,152 (reworded),Acts endangering sovereignty; the word sedition is not used
-141,189(1),Unlawful assembly
-147,191(2),Rioting
-149,190,Member of unlawful assembly
-153A,196,Promoting enmity between groups
-186,221,Obstructing a public servant
-279,281,Rash driving on a public way
-295A,299,Outraging religious feelings
-302,103(1),Murder
-304,105,Culpable homicide not amounting to murder
-304A,106(1),Death by negligence
+1,1(1),Title and extent of the Code
+2,1(3),Punishment of offences committed in India
+3,1(4),Offences committed outside India but triable here
+4,1(5),Extension of the Code to offences outside India
+5,1(6),Certain laws not affected
+6,3(1),Definitions to be read with the exceptions
+7,3(2),Same meaning of an expression throughout the Code
+8,2(10),Gender
+9,2(22),Number (singular and plural)
+10,"2(19), 2(35)",Man and woman
+11,2(26),Person
+12,2(27),Public
+17,2(12),Government
+19,2(16),Judge
+20,2(5),Court (Court of Justice)
+21,2(28),Public servant
+22,2(21),Movable property
+23,"2(36), (37), (38)",Wrongful gain and wrongful loss
+24,2(7),Dishonestly
+25,2(9),Fraudulently
+26,2(29),Reason to believe
+27,3(3),"Property in the possession of a wife, clerk or servant"
+28,2(4),Counterfeit
+29,2(8),Document
+29A,2(8),Electronic record
+30,2(31),Valuable security
+31,2(34),Will
+32,3(4),Words for acts include illegal omissions
+33,"2(1), 2(25)",Act and omission
+34,3(5),Acts done by several persons with common intention
+35,3(6),Act criminal because of a shared knowledge or intention
+36,3(7),Effect caused partly by act and partly by omission
+37,3(8),Co-operating by doing one of several acts of an offence
+38,3(9),Persons in one criminal act guilty of different offences
+39,2(33),Voluntarily
+40,2(24),Offence
+41,2(30),Special law
+42,2(18),Local law
+43,2(15),"Illegal, and legally bound to do"
+44,2(14),Injury
+45,2(17),Life
+46,2(6),Death
+47,2(2),Animal
+48,2(32),Vessel
+49,2(20),Year and month
+51,2(23),Oath
+52,2(11),Good faith
+52A,2(13),Harbour
+53,4,Punishments
+54,5,Commutation of a death sentence
+55,5,Commutation of life imprisonment
+55A,5,Meaning of appropriate Government
+57,6,Fractions of terms of punishment
+60,7,Sentence may be (in certain cases of imprisonment) wholly or partly rigorous or simple
+63,8(1),Amount of fine
+64,8(2),Imprisonment for not paying a fine
+65,8(3),Limit of imprisonment for not paying a fine
+66,8(4),Kind of imprisonment for not paying a fine
+67,8(5),Default of fine where the offence is punishable with fine only
+68,8(6),Imprisonment ends when the fine is paid
+69,8(6),Imprisonment ends on proportional payment of the fine
+70,8(7),Time limit for recovering a fine
+71,9,Limit of punishment of offence made up of several offences
+72,10,"Punishment of person guilty of one of several offences, judgment stating that it is doubtful of which"
+73,11,Solitary confinement
+74,12,Limit of solitary confinement
+75,13,Enhanced punishment for certain offences after previous conviction
+76,14,"Act done by a person bound, or by mistake of fact believing himself bound, by law"
+77,15,Act of Judge when acting judicially
+78,16,Act done pursuant to judgment or order of Court
+79,17,"Act done by a person justified, or by mistake of fact believing himself justified, by law"
+80,18,Accident in doing a lawful act
+81,19,"Act likely to cause harm, but done without criminal intent, and to prevent other harm"
+82,20,Act of a child under seven years of age
+83,21,Act of a child above seven and under twelve years of age of immature understanding
+84,22,Act of a person of unsound mind
+85,23,Act of a person incapable of judgment by reason of intoxication caused against his will
+86,24,Offence requiring a particular intent or knowledge committed by one who is intoxicated
+87,25,"Act not intended and not known to be likely to cause death or grievous hurt, done by consent"
+88,26,"Act not intended to cause death, done by consent in good faith for person's benefit"
+89,27,"Act done in good faith for benefit of child or person of unsound mind, by, or by consent of guardian"
+90,28,Consent known to be given under fear or misconception
+91,29,Exclusion of acts which are offences independently of harm caused
+92,30,Act done in good faith for benefit of a person without consent
+93,31,Communication made in good faith
+94,32,Act to which a person is compelled by threats
+95,33,Act causing slight harm
+96,34,Things done in private defence
+97,35,Right of private defence of body and of property
+98,36,"Right of private defence against act of a person of unsound mind, etc"
+99,37,Acts against which there is no right of private defence
+100,38,When right of private defence of body extends to causing death
+101,39,When such right extends to causing any harm other than death
+102,40,Commencement and continuance of right of private defence of body
+103,41,When right of private defence of property extends to causing death
+104,42,When such right extends to causing any harm other than death
+105,43,Commencement and continuance of right of private defence of property
+106,44,Right of private defence against deadly assault when there is risk of harm to innocent person
+107,45,Abetment of a thing
+108,46,Abettor
+108A,47,Abetment in India of offences outside India
+109,49,Punishment of abetment if act abetted is committed in consequence and where no express provision is made for its punishment
+110,50,Punishment of abetment if person abetted does act with different intention from that of abettor
+111,51,Liability of abettor when one act abetted and different act done
+112,52,Abettor when liable to cumulative punishment for act abetted and for act done
+113,53,Liability of abettor for an effect caused by act abetted different from that intended by abettor
+114,54,Abettor present when offence is committed
+115,55,Abetment of offence punishable with death or imprisonment for life
+116,56,Abetment of offence punishable with imprisonment
+117,57,Abetting commission of offence by public or by more than ten persons
+118,58,Concealing design to commit offence punishable with death or imprisonment for life
+119,59,Public servant concealing design to commit offence which it is his duty to prevent
+120,60,Concealing design to commit offence punishable with imprisonment
+120A,61(1),Criminal conspiracy (definition)
+120B,61(2),Criminal conspiracy (punishment)
+121,147,"Waging, or attempting to wage war, or abetting waging of war, against Government of India"
+121A,148,Conspiracy to commit offences punishable by section 147 (new section number)
+122,149,"Collecting arms, etc., with intention of waging war against Government of India"
+123,150,Concealing with intent to facilitate design to wage war
+124,151,"Assaulting President, Governor, etc., with intent to compel or restrain exercise of any lawful power"
+125,153,Waging war against Government of any foreign State at peace with Government of India
+126,154,Committing depredation on territories of foreign State at peace with Government of India
+127,155,Receiving property taken by war or depredation mentioned in sections 153 and 154 (new section number)
+128,156,Public servant voluntarily allowing prisoner of State or war to escape
+129,157,Public servant negligently suffering such prisoner to escape
+130,158,"Aiding escape of, rescuing or harbouring such prisoner"
+131,159,"Abetting mutiny, or attempting to seduce a soldier, sailor or airman from his duty"
+132,160,"Abetment of mutiny, if mutiny is committed in consequence thereof"
+133,161,"Abetment of assault by soldier, sailor or airman on his superior officer, when in execution of his office"
+134,162,"Abetment of such assault, if assault committed"
+135,163,"Abetment of desertion of soldier, sailor or airman"
+136,164,Harbouring deserter
+137,165,Deserter concealed on board merchant vessel through negligence of master
+138,166,"Abetment of act of insubordination by soldier, sailor or airman"
+139,167,Persons subject to certain Acts
+140,168,"Wearing garb or carrying token used by soldier, sailor or airman"
+141,189(1),Unlawful assembly (definition)
+142,189(2),Being a member of an unlawful assembly
+143,189(2),Unlawful assembly (punishment)
+144,189(4),Joining an unlawful assembly armed with a deadly weapon
+145,189(3),Staying in an unlawful assembly ordered to disperse
+146,191(1),Rioting (definition)
+147,191(2),Rioting (punishment)
+148,191(3),Rioting armed with a deadly weapon
+149,190,Every member of unlawful assembly guilty of offence committed in prosecution of common object
+150,189(6),Hiring persons to join an unlawful assembly
+151,189(5),Staying in an assembly of five or more ordered to disperse
+152,195,"Assaulting or obstructing public servant when suppressing riot, etc"
+153,192,Wantonly giving provocation with intent to cause riot-if rioting be committed; if not committed
+153A,196,"Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony"
+153B,197,"Imputations, assertions prejudicial to national integration"
+154,193(1),Owner or occupier of land where an unlawful assembly is held
+155,193(2),Person for whose benefit a riot is committed
+156,193(3),Agent of the owner for whose benefit a riot is committed
+157,189(7),Harbouring persons hired for an unlawful assembly
+158,"189(8), 189(9)",Being hired to take part in an unlawful assembly or riot
+159,194(1),Affray (definition)
+160,194(2),Affray (punishment)
+166,198,"Public servant disobeying law, with intent to cause injury to any person"
+166A,199,Public servant disobeying direction under law
+166B,200,Punishment for non-treatment of victim
+167,201,Public servant framing an incorrect document with intent to cause injury
+168,202,Public servant unlawfully engaging in trade
+169,203,Public servant unlawfully buying or bidding for property
+170,204,Personating a public servant
+171,205,Wearing garb or carrying token used by public servant with fraudulent intent
+171A,169,"Candidate, electoral right defined"
+171B,170,Bribery
+171C,171,Undue influence at elections
+171D,172,Personation at elections
+171E,173,Punishment for bribery
+171F,174,Punishment for undue influence or personation at an election
+171G,175,False statement in connection with an election
+171H,176,Illegal payments in connection with an election
+171I,177,Failure to keep election accounts
+172,206,Absconding to avoid service of summons or other proceeding
+173,207,"Preventing service of summons or other proceeding, or preventing publication thereof"
+174,208,Non-attendance in obedience to an order from public servant
+174A,209,"Non-appearance in response to a proclamation under section 84 of Bharatiya Nagarik Suraksha Sanhita, 2023 (new section number)"
+175,210,Omission to produce document or electronic record to public servant by person legally bound to produce it
+176,211,Omission to give notice or information to public servant by person legally bound to give it
+177,212,Furnishing false information
+178,213,Refusing oath or affirmation when duly required by public servant to make it
+179,214,Refusing to answer public servant authorised to question
+180,215,Refusing to sign statement
+181,216,False statement on oath or affirmation to public servant or person authorised to administer an oath or affirmation
+182,217,"False information, with intent to cause public servant to use his lawful power to injury of another person"
+183,218,Resistance to taking of property by lawful authority of a public servant
+184,219,Obstructing sale of property offered for sale by authority of public servant
+185,220,Illegal purchase or bid for property offered for sale by authority of public servant
+186,221,Obstructing public servant in discharge of public functions
+187,222,Omission to assist public servant when bound by law to give assistance
+188,223,Disobedience to order duly promulgated by public servant
+189,224,Threat of injury to public servant
+190,225,Threat of injury to induce person to refrain from applying for protection to public servant
+191,227,Giving false evidence
+192,228,Fabricating false evidence
+193,229,Punishment for false evidence
+194,230,Giving or fabricating false evidence with intent to procure conviction of capital offence
+195,231,Giving or fabricating false evidence with intent to procure conviction of offence punishable with imprisonment for life or imprisonment
+195A,232,Threatening any person to give false evidence
+196,233,Using evidence known to be false
+197,234,Issuing or signing false certificate
+198,235,Using as true a certificate known to be false
+199,236,False statement made in declaration which is by law receivable as evidence
+200,237,Using as true such declaration knowing it to be false
+201,238,"Causing disappearance of evidence of offence, or giving false information to screen offender"
+202,239,Intentional omission to give information of offence by person bound to inform
+203,240,Giving false information respecting an offence committed
+204,241,Destruction of document or electronic record to prevent its production as evidence
+205,242,False personation for purpose of act or proceeding in suit or prosecution
+206,243,Fraudulent removal or concealment of property to prevent its seizure as forfeited or in execution
+207,244,Fraudulent claim to property to prevent its seizure as forfeited or in execution
+208,245,Fraudulently suffering decree for sum not due
+209,246,Dishonestly making false claim in Court
+210,247,Fraudulently obtaining decree for sum not due
+211,248,False charge of offence made with intent to injure
+212,249,Harbouring offender
+213,250,"Taking gift, etc., to screen an offender from punishment"
+214,251,Offering gift or restoration of property in consideration of screening offender
+215,252,"Taking gift to help to recover stolen property, etc"
+216,253,Harbouring offender who has escaped from custody or whose apprehension has been ordered
+216A,254,Penalty for harbouring robbers or dacoits
+217,255,Public servant disobeying direction of law with intent to save person from punishment or property from forfeiture
+218,256,Public servant framing incorrect record or writing with intent to save person from punishment or property from forfeiture
+219,257,"Public servant in judicial proceeding corruptly making report, etc., contrary to law"
+220,258,Commitment for trial or confinement by person having authority who knows that he is acting contrary to law
+221,259,Intentional omission to apprehend on part of public servant bound to apprehend
+222,260,Intentional omission to apprehend on part of public servant bound to apprehend person under sentence or lawfully committed
+223,261,Escape from confinement or custody negligently suffered by public servant
+224,262,Resistance or obstruction by a person to his lawful apprehension
+225,263,Resistance or obstruction to lawful apprehension of another person
+225A,264,"Omission to apprehend, or sufferance of escape, on part of public servant, in cases not otherwise provided for"
+225B,265,Resistance or obstruction to lawful apprehension or escape or rescue in cases not otherwise provided for
+227,266,Violation of condition of remission of punishment
+228,267,Intentional insult or interruption to public servant sitting in judicial proceeding
+228A,"72, 73",Disclosing the identity of a victim; publishing court proceedings
+229,268,Personation of assessor
+229A,269,Failure by person released on bail bond or bond to appear in Court
+230,178,Coin and Indian coin (definition)
+231,178,Counterfeiting coin
+232,178,Counterfeiting Indian coin
+233,181,Making or selling an instrument for counterfeiting coin
+234,181,Making or selling an instrument for counterfeiting Indian coin
+235,181,Possessing an instrument for counterfeiting coin
+237,179,Import or export of counterfeit coin
+238,179,Import or export of counterfeits of Indian coin
+239,179,Delivery of coin known to be counterfeit
+240,179,Delivery of Indian coin known to be counterfeit
+241,179,Delivery of coin not first known to be counterfeit
+242,180,Possession of counterfeit coin
+243,180,Possession of counterfeit Indian coin
+244,187,Person employed in mint causing coin to be of different weight or composition from that fixed by law
+245,188,Unlawfully taking coining instrument from mint
+246,178,Diminishing the weight or altering the composition of coin
+247,178,"The same, for Indian coin"
+248,178,Altering a coin to pass as another coin
+249,178,"The same, for Indian coin"
+250,179,Delivery of altered coin
+251,179,Delivery of altered Indian coin
+252,180,Possession of altered coin
+253,180,Possession of altered Indian coin
+254,179,Delivery of altered coin not first known to be altered
+255,178,Counterfeiting a Government stamp
+256,181,Possessing an instrument for counterfeiting a Government stamp
+257,181,Making or selling an instrument for counterfeiting a stamp
+258,179,Sale of a counterfeit Government stamp
+259,180,Possession of a counterfeit Government stamp
+260,179,Using a counterfeit Government stamp as genuine
+261,183,"Effacing writing from substance bearing Government stamp, or removing from document a stamp used for it, with intent to cause loss to Government"
+262,184,Using Government stamp known to have been before used
+263,185,Erasure of mark denoting that stamp has been used
+263A,186,Prohibition of fictitious stamps
+268,270,Public nuisance
+269,271,Negligent act likely to spread infection of disease dangerous to life
+270,272,Malignant act likely to spread infection of disease dangerous to life
+271,273,Disobedience to quarantine rule
+272,274,Adulteration of food or drink intended for sale
+273,275,Sale of noxious food or drink
+274,276,Adulteration of drugs
+275,277,Sale of adulterated drugs
+276,278,Sale of drug as a different drug or preparation
+277,279,Fouling water of public spring or reservoir
+278,280,Making atmosphere noxious to health
+279,281,Rash driving or riding on a public way
+280,282,Rash navigation of vessel
+281,283,"Exhibition of false light, mark or buoy"
+282,284,Conveying person by water for hire in unsafe or overloaded vessel
+283,285,Danger or obstruction in public way or line of navigation
+284,286,Negligent conduct with respect to poisonous substance
+285,287,Negligent conduct with respect to fire or combustible matter
+286,288,Negligent conduct with respect to explosive substance
+287,289,Negligent conduct with respect to machinery
+288,290,"Negligent conduct with respect to pulling down, repairing or constructing buildings, etc"
+289,291,Negligent conduct with respect to animal
+290,292,Punishment for public nuisance in cases not otherwise provided for
+291,293,Continuance of nuisance after injunction to discontinue
+292,294,"Sale, etc., of obscene books, etc"
+293,295,"Sale, etc., of obscene objects to child"
+294,296,Obscene acts and songs
+294A,297,Keeping lottery office
+295,298,Injuring or defiling place of worship with intent to insult religion of any class
+295A,299,"Deliberate and malicious acts, intended to outrage religious feelings of any class by insulting its religion or religious beliefs"
+296,300,Disturbing religious assembly
+297,301,"Trespassing on burial places, etc"
+298,302,"Uttering words, etc., with deliberate intent to wound religious feelings of any person"
+299,100,Culpable homicide
+300,101,Murder
+301,102,Culpable homicide by causing death of person other than person whose death was intended
+302,103(1),Murder (punishment)
+303,104,Punishment for murder by life-convict
+304,105,Punishment for culpable homicide not amounting to murder
+304A,106(1),Causing death by negligence
 304B,80,Dowry death
+305,107,Abetment of suicide of child or person of unsound mind
 306,108,Abetment of suicide
 307,109,Attempt to murder
-323,115(2),Voluntarily causing hurt
+308,110,Attempt to commit culpable homicide
+312,88,Causing miscarriage
+313,89,Causing miscarriage without woman's consent
+314,90,Death caused by act done with intent to cause miscarriage
+315,91,Act done with intent to prevent child being born alive or to cause to die after birth
+316,92,Causing death of quick unborn child by act amounting to culpable homicide
+317,93,"Exposure and abandonment of child under twelve years of age, by parent or person having care of it"
+318,94,Concealment of birth by secret disposal of dead body
+319,114,Hurt
+320,116,Grievous hurt
+321,115(1),Voluntarily causing hurt (definition)
+322,117(1),Voluntarily causing grievous hurt (definition)
+323,115(2),Voluntarily causing hurt (punishment)
 324,118(1),Hurt by dangerous weapons
-325,117(2),Grievous hurt
+325,117(2),Voluntarily causing grievous hurt (punishment)
 326,118(2),Grievous hurt by dangerous weapons
-341,126(2),Wrongful restraint
-342,127(2),Wrongful confinement
-353,132,Assault to deter a public servant
-354,74,Assault on a woman to outrage modesty
+326A,124(1),Grievous hurt by acid
+326B,124(2),Throwing or attempting to throw acid
+327,119(1),Hurt to extort property
+328,123,"Causing hurt by means of poison, etc., with intent to commit an offence"
+329,119(2),Grievous hurt to extort property
+330,120(1),Hurt to extort a confession
+331,120(2),Grievous hurt to extort a confession
+332,121(1),Hurt to deter a public servant from duty
+333,121(2),Grievous hurt to deter a public servant from duty
+334,122(1),Hurt on provocation
+335,122(2),Grievous hurt on provocation
+336,125,Act endangering life or personal safety
+337,125,Hurt by an act endangering life
+338,125,Grievous hurt by an act endangering life
+339,126(1),Wrongful restraint (definition)
+340,127(1),Wrongful confinement (definition)
+341,126(2),Wrongful restraint (punishment)
+342,127(2),Wrongful confinement (punishment)
+343,127(3),Wrongful confinement for three days or more
+344,127(4),Wrongful confinement for ten days or more
+345,127(5),Wrongful confinement after a writ for release
+346,127(6),Wrongful confinement in secret
+347,127(7),Wrongful confinement to extort property
+348,127(8),Wrongful confinement to extort a confession
+349,128,Force
+350,129,Criminal force
+351,130,Assault
+352,131,Punishment for assault or criminal force otherwise than on grave provocation
+353,132,Assault or criminal force to deter public servant from discharge of his duty
+354,74,Assault or use of criminal force to woman with intent to outrage her modesty
 354A,75,Sexual harassment
-354B,76,Assault with intent to disrobe
+354B,76,Assault or use of criminal force to woman with intent to disrobe
 354C,77,Voyeurism
 354D,78,Stalking
-363,137(2),Kidnapping
+355,133,"Assault or criminal force with intent to dishonour person, otherwise than on grave provocation"
+356,134,Assault or criminal force in attempt to commit theft of property carried by a person
+357,135,Assault or criminal force in attempt to wrongfully confine a person
+358,136,Assault or criminal force on grave provocation
+359,137(1),Kidnapping (two kinds)
+360,137(1)(a),Kidnapping from India
+361,137(1)(b),Kidnapping from lawful guardianship
+362,138,Abduction
+363,137(2),Kidnapping (punishment)
+363A,139,Kidnapping or maiming a child for purposes of begging
+364,140(1),Kidnapping or abducting in order to murder
+364A,140(2),Kidnapping for ransom
+365,140(3),Kidnapping to secretly and wrongfully confine a person
+366,87,"Kidnapping, abducting or inducing woman to compel her marriage, etc"
+366A,96,Procuration of child
+366B,141,Importation of girl or boy from foreign country
+367,140(4),Kidnapping to subject a person to grievous hurt or slavery
+368,142,"Wrongfully concealing or keeping in confinement, kidnapped or abducted person"
+369,97,Kidnapping or abducting child under ten years of age with intent to steal from its person
+370,143,Trafficking of person
+370A,144,Exploitation of a trafficked person
+371,145,Habitual dealing in slaves
+372,98,"Selling child for purposes of prostitution, etc"
+373,99,"Buying child for purposes of prostitution, etc"
+374,146,Unlawful compulsory labour
 375,63,Rape (definition)
-376,64,Rape (punishment)
-379,303(2),Theft
-384,308(2),Extortion
-392,309(4),Robbery
-395,310(2),Dacoity
-406,316(2),Criminal breach of trust
-409,316(5),"Breach of trust by public servant, banker or agent"
+376,"64, 65",Rape (punishment)
+376A,66,Punishment for causing death or resulting in persistent vegetative state of victim
+376AB,65(2),Rape of a woman under twelve years of age
+376B,67,Sexual intercourse by husband upon his wife during separation
+376C,68,Sexual intercourse by a person in authority
+376D,70(1),Gang rape
+376DA,70(2),Gang rape of a woman under sixteen (now under eighteen)
+376DB,70(2),Gang rape of a woman under twelve (now under eighteen)
+376E,71,Repeat offenders
+378,303(1),Theft (definition)
+379,303(2),Theft (punishment)
+380,305,"Theft in a dwelling house, or means of transportation or place of worship, etc"
+381,306,Theft by clerk or servant of property in possession of master
+382,307,"Theft after preparation made for causing death, hurt or restraint in order to committing of theft"
+383,308(1),Extortion (definition)
+384,308(2),Extortion (punishment)
+385,308(3),Putting a person in fear of injury in order to commit extortion
+386,308(5),Extortion by fear of death or grievous hurt
+387,308(4),Putting a person in fear of death in order to commit extortion
+388,308(7),Extortion by threat of accusing a person of an offence
+389,308(6),Putting a person in fear of accusation in order to commit extortion
+390,"309(1), (2), (3)",Robbery (definition)
+391,310(1),Dacoity (definition)
+392,309(4),Robbery (punishment)
+393,309(5),Attempt to commit robbery
+394,309(6),Hurt while committing robbery
+395,310(2),Dacoity (punishment)
+396,310(3),Dacoity with murder
+397,311,"Robbery, or dacoity, with attempt to cause death or grievous hurt"
+398,312,Attempt to commit robbery or dacoity when armed with deadly weapon
+399,310(4),Preparing to commit dacoity
+400,310(6),Belonging to a gang of dacoits
+401,313,"Punishment for belonging to gang of robbers, etc"
+402,310(5),Assembling to commit dacoity
+403,314,Dishonest misappropriation of property
+404,315,Dishonest misappropriation of property possessed by deceased person at the time of his death
+405,316(1),Criminal breach of trust (definition)
+406,316(2),Criminal breach of trust (punishment)
+407,316(3),Breach of trust by a carrier or warehouse-keeper
+408,316(4),Breach of trust by a clerk or servant
+409,316(5),"Breach of trust by a public servant, banker, merchant or agent"
+410,317(1),Stolen property (definition)
 411,317(2),Receiving stolen property
+412,317(3),Receiving property stolen in a dacoity
+413,317(4),Habitually dealing in stolen property
+414,317(5),Helping to conceal stolen property
 415,318(1),Cheating (definition)
+416,319(1),Cheating by personation (definition)
+417,318(2),Cheating (punishment)
+418,318(3),Cheating a person whose interest one was bound to protect
+419,319(2),Cheating by personation (punishment)
 420,318(4),Cheating and dishonestly inducing delivery of property
-447,329(3),Criminal trespass
-448,329(4),House trespass
+421,320,Dishonest or fraudulent removal or concealment of property to prevent distribution among creditors
+422,321,Dishonestly or fraudulently preventing debt being available for creditors
+423,322,Dishonest or fraudulent execution of deed of transfer containing false statement of consideration
+424,323,Dishonest or fraudulent removal or concealment of property
+425,324(1),Mischief (definition)
+426,324(2),Mischief (punishment)
+427,324(4),"Mischief causing damage (old limit ₹50, new limit ₹20,000)"
+428,325,Killing or maiming an animal worth ₹10 or more
+429,325,Killing or maiming cattle or an animal worth ₹50 or more
+430,326(a),Mischief by injury to irrigation or water supply
+431,326(b),"Mischief by injury to a road, bridge or river"
+432,326(c),Mischief by flooding or blocking drainage
+433,326(d),Mischief to a lighthouse or sea-mark
+434,326(e),Mischief by moving a landmark fixed by authority
+435,326(f),Mischief by fire or explosive to cause damage
+436,326(g),Mischief by fire or explosive to destroy a house
+437,327(1),Mischief to a decked vessel (now also rail and aircraft)
+438,327(2),The same mischief by fire or explosive
+439,328,"Punishment for intentionally running vessel aground or ashore with intent to commit theft, etc"
+440,324(6),Mischief after preparing to cause death or hurt
+441,329(1),Criminal trespass (definition)
+442,329(2),House-trespass (definition)
+443,330(1),Lurking house-trespass (definition)
+445,330(2),House-breaking (definition)
+447,329(3),Criminal trespass (punishment)
+448,329(4),House-trespass (punishment)
+449,332(a),House-trespass to commit an offence punishable with death
+450,332(b),House-trespass to commit an offence punishable with life imprisonment
+451,332(c),House-trespass to commit an offence punishable with imprisonment
+452,333,"House-trespass after preparation for hurt, assault or wrongful restraint"
+453,331(1),Lurking house-trespass or house-breaking (punishment)
+454,331(3),House-breaking to commit an offence
+455,331(5),House-breaking after preparing to cause hurt
+456,331(2),House-breaking by night
+457,331(4),House-breaking by night to commit an offence
+458,331(6),House-breaking by night after preparing to cause hurt
+459,331(7),Grievous hurt while committing house-breaking
+460,331(8),Death or grievous hurt by one of a group in house-breaking by night
+461,334(1),Dishonestly breaking open a closed receptacle
+462,334(2),"The same, by a person entrusted with it"
 463,336(1),Forgery (definition)
+464,335,Making a false document
 465,336(2),Forgery (punishment)
-468,336(3),Forgery for cheating
-471,340(2),Using a forged document
-494,82(1),Marrying again during lifetime of spouse
-495,82(2),"Same, with former marriage concealed"
-498A,85 and 86,Cruelty by husband or relatives
+466,337,"Forgery of record of Court or of public register, etc"
+467,338,"Forgery of valuable security, will, etc"
+468,336(3),Forgery for the purpose of cheating
+469,336(4),Forgery to harm reputation
+470,340(1),Forged document (definition)
+471,340(2),Using a forged document as genuine
+472,341(1),Making a counterfeit seal to forge a valuable security
+473,341(2),Making a counterfeit seal for other forgery
+474,339,"Having possession of document described in section 337 or section 338, knowing it to be forged and intending to use it as genuine (new section number)"
+475,342(1),Counterfeiting a mark used to authenticate a valuable security
+476,342(2),Counterfeiting a mark used to authenticate other documents
+477,343,"Fraudulent cancellation, destruction, etc., of will, authority to adopt, or valuable security"
+477A,344,Falsification of accounts
+479,345(1),Property mark (definition)
+481,345(2),Using a false property mark (definition)
+482,345(3),Using a false property mark (punishment)
+483,347(1),Counterfeiting a property mark used by another
+484,347(2),Counterfeiting a mark used by a public servant
+485,348,Making or possession of any instrument for counterfeiting a property mark
+486,349,Selling goods marked with a counterfeit property mark
+487,350(1),Making a false mark on a receptacle containing goods
+488,350(2),Using such a false mark
+489,346,Tampering with property mark with intent to cause injury
+489A,178,Counterfeiting currency-notes or bank-notes
+489B,179,Using forged currency-notes as genuine
+489C,180,Possession of forged currency-notes
+489D,181,Making or possessing materials for forging currency-notes
+489E,182,Making or using documents resembling currency-notes or bank-notes
+491,357,Breach of contract to attend on and supply wants of helpless person
+493,81,Cohabitation caused by man deceitfully inducing belief of lawful marriage
+494,82(1),Marrying again while husband or wife is alive (bigamy)
+495,82(2),Bigamy with the former marriage concealed
+496,83,Marriage ceremony fraudulently gone through without lawful marriage
+498,84,Enticing or taking away or detaining with criminal intent a married woman
+498A,"85, 86",Cruelty by husband or his relatives (Section 86 defines cruelty)
 499,356(1),Defamation (definition)
 500,356(2),Defamation (punishment)
+501,356(3),Printing or engraving defamatory matter
+502,356(4),Selling printed defamatory matter
 503,351(1),Criminal intimidation (definition)
-506,351(2) and (3),Criminal intimidation (punishment)
-509,79,Word or act to insult modesty of a woman
+504,352,Intentional insult with intent to provoke breach of peace
+505,353,Statements conducing to public mischief
+506,"351(2), (3)",Criminal intimidation (punishment)
+507,351(4),Criminal intimidation by an anonymous communication
+508,354,Act caused by inducing person to believe that he will be rendered an object of Divine displeasure
+509,79,"Word, gesture or act intended to insult modesty of a woman"
+510,355,Misconduct in public by a drunken person
+511,62,Punishment for attempting to commit offences punishable with imprisonment for life or other imprisonment
